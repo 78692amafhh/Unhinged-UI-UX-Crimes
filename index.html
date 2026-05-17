@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frustrating Gov Site</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- POPUP -->
+  <div class="popup" id="popup">
+    ⚠ WARNING: Your session may already be expired.
+    <button onclick="closePopup()">OK</button>
+  </div>
+
+  <div class="container">
+
+    <h1>Frustrating Gov Site</h1>
+
+    <marquee>
+      Welcome Citizen • Server under maintenance since 2014
+    </marquee>
+
+    <input type="text" id="username"
+      placeholder="Enter Aadhaar Name">
+
+    <input type="password" id="password"
+      placeholder="Password">
+
+    <p id="captchaText"></p>
+
+    <input type="text" id="captchaInput"
+      placeholder="Enter captcha">
+
+    <button id="loginBtn">
+      Login
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+
+  <link rel="stylesheet"
+    href="style.css">
+</head>
+<body>
+
+<h1 class="blink">
+  Citizen Dashboard
+</h1>
+
+<marquee behavior="alternate">
+
+  ⚠ WARNING:
+  Too many citizens using portal ⚠
+
+</marquee>
+
+<div class="fake-ad">
+  Congratulations!
+  You are citizen number 4728391
+</div>
+
+<button onclick="fakeError()">
+  Income Certificate
+</button>
+
+<button onclick="fakeError()">
+  Water Bill
+</button>
+
+<button onclick="fakeError()">
+  Electricity Complaint
+</button>
+
+<button onclick="goForm()">
+  Download Certificate
+</button>
+
+<script>
+
+function fakeError(){
+
+  const errors = [
+
+    "Server Busy",
+    "Please try after 7 working years",
+    "Unknown error",
+    "Portal emotionally unavailable"
+
+  ];
+
+  alert(
+    errors[
+      Math.floor(Math.random() * errors.length)
+    ]
+  );
+}
+
+function goForm(){
+
+  alert("Redirecting...");
+  alert("Redirect failed...");
+  alert("Redirecting again...");
+
+  window.location.href = "form.html";
+}
+
+setInterval(() => {
+
+  alert("⚠ Session Expiring Soon");
+
+}, 20000);
+
+</script>
+
+</body>
+</html>

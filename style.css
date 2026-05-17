@@ -1,0 +1,68 @@
+body{
+  background: yellow;
+  font-family: Comic Sans MS;
+  overflow-x: scroll;
+  text-align: center;
+}
+
+.container{
+  width: 350px;
+  margin: 100px auto;
+  background: lime;
+  padding: 20px;
+  border: 6px dashed red;
+  box-shadow: 0 0 20px black;
+}
+
+input{
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border: 3px solid blue;
+}
+
+button{
+  padding: 10px 20px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+button:hover{
+  transform: rotate(-3deg);
+}
+
+.popup{
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: white;
+  padding: 20px;
+  border: 3px solid red;
+  z-index: 999;
+}
+
+marquee{
+  color: blue;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.fake-ad{
+  background: pink;
+  padding: 10px;
+  margin: 20px;
+  border: 4px dotted purple;
+}
+
+.blink{
+  animation: blink 0.4s infinite;
+}
+
+@keyframes blink{
+  50%{
+    opacity: 0;
+  }
+}
