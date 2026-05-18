@@ -2,14 +2,12 @@
 <html>
 <head>
   <title>Certificate Form</title>
-
-  <link rel="stylesheet"
-    href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <h1>
-  Income Certificate Form
+Income Certificate Form
 </h1>
 
 <input type="text"
@@ -26,24 +24,18 @@
     Select Blood Group
   </option>
 
-  <option>
-    WiFi
-  </option>
-
-  <option>
-    Bluetooth
-  </option>
-
-  <option>
-    HDMI
-  </option>
+  <option>2G</option>
+<option>Bluetooth</option>
+<option>HDMI Positive</option>
+<option>USB-C Negative</option>
+<option>Windows XP+</option>
 
 </select>
 
 <br><br>
 
 <button onclick="submitForm()">
-  Submit Form
+Submit Form
 </button>
 
 <script>
@@ -59,34 +51,36 @@ function submitForm(){
   const blood =
     document.getElementById("blood").value;
 
-  // VALIDATION
   if(father === "" || pet === ""){
+
     alert(
-      "All useless fields are mandatory."
+      "All useless fields are mandatory"
     );
+
     return;
   }
 
   if(blood === ""){
+
     alert(
-      "Please select your internet blood group."
+      "Please select your internet blood group"
     );
+
     return;
   }
 
-  // CHAOS
   alert("Uploading documents...");
   alert("Compressing government pixels...");
   alert("Verifying DNA...");
+  alert("Checking emotional stability...");
   alert("Are you sure?");
   alert("Really sure?");
   alert("Final sure?");
-  alert("Emotionally prepared?");
 
   setTimeout(() => {
 
     alert(
-      "Certificate Downloaded Successfully"
+      "Certificate Downloaded Successfully 😭"
     );
 
   }, 1500);

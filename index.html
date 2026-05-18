@@ -9,38 +9,74 @@
 </head>
 <body>
 
-  <!-- POPUP -->
-  <div class="popup" id="popup">
-    ⚠ WARNING: Your session may already be expired.
-    <button onclick="closePopup()">OK</button>
+<!-- COOKIE MAFIA -->
+<div id="cookieBox" class="cookie-box">
+  🍪 Accept cookies or national security may be affected.
+  <br><br>
+
+  <button onclick="acceptCookies()">
+    Accept
+  </button>
+
+  <button onclick="rejectCookies()">
+    Reject
+  </button>
+</div>
+
+<!-- LOGIN -->
+<div class="container">
+
+  <h1>Frustrating Gov Site</h1>
+
+  <marquee>
+    Government Portal Running On Emotional Damage Since 2004
+  </marquee>
+
+  <input type="text"
+    id="username"
+    placeholder="Citizen Name">
+
+  <input type="password"
+    id="password"
+    placeholder="Password">
+
+  <p id="captchaText"></p>
+
+  <input type="text"
+    id="captchaInput"
+    placeholder="Enter Captcha">
+
+  <button id="loginBtn">
+    Login
+  </button>
+
+</div>
+
+<!-- BOSS FIGHT -->
+<div id="bossFight" class="boss-fight hidden">
+
+  <h1>LOGIN BOSS FIGHT 😭</h1>
+
+  <p>
+    Defeat the Government Dragon To Login
+  </p>
+
+  <div class="health-bar">
+    <div id="bossHealth"></div>
   </div>
 
-  <div class="container">
+  <button onclick="attackBoss()">
+    Attack Boss
+  </button>
 
-    <h1>Frustrating Gov Site</h1>
+</div>
 
-    <marquee>
-      Welcome Citizen • Server under maintenance since 2014
-    </marquee>
+<!-- TSUNAMI -->
+<div id="tsunami" class="tsunami hidden">
+  🌊 TSUNAMI UPDATE 🌊
+</div>
 
-    <input type="text" id="username"
-      placeholder="Enter Aadhaar Name">
-
-    <input type="password" id="password"
-      placeholder="Password">
-
-    <p id="captchaText"></p>
-
-    <input type="text" id="captchaInput"
-      placeholder="Enter captcha">
-
-    <button id="loginBtn">
-      Login
-    </button>
-
-  </div>
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
